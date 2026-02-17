@@ -1,0 +1,15 @@
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.venv/
+.env
+.DS_Store
+.idea/
+cache/
+*.npy
+*.pkl
+.pytest_cache/
+.mypy_cache/

@@ -1,4 +1,4 @@
-# RAG Movie Search Engine (Hoopla-style) — Keyword + Semantic + Hybrid + Multimodal
+# RAG Movie Search Engine — Keyword + Semantic + Hybrid + Multimodal
 
 A practical movie search playground built step-by-step with:
 
@@ -485,3 +485,4 @@ rm -rf cache/*
 ```
 
 Then rerun your relevant build/verify commands.
+
